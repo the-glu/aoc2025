@@ -80,3 +80,9 @@ def printmap(m, mx, my):
         for y in range(0, my):
             print(m.get((x, y), ''), end='')
         print("")
+
+def printmapr(m, mx, my):
+    for y in range(0, my):
+        for x in range(0, mx):
+            print(m.get((x, y), ' '), end='')
+        print("")
